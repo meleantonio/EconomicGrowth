@@ -1,7 +1,7 @@
 # Jones (2022) Empty Planet in Lean
 
 This is the `JonesEmptyPlanet/` proof project in
-[meleantonio/EconomicGrowth](https://github.com/meleantonio/EconomicGrowth).
+[LeanEconomics/EconomicGrowth](https://github.com/LeanEconomics/EconomicGrowth).
 Run the commands below from this directory: `cd JonesEmptyPlanet` from the
 repository root. [Return to the growth library index](../README.md).
 

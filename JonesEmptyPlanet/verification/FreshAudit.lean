@@ -1011,8 +1011,9 @@ theorem knowledge_strictMonoOn {A₀ α N₀ lam β η : ℝ}
     refine mul_pos hApos ?_
     exact div_pos (mul_pos (gA0_pos hα hN hA) (exp_pos _)) hphi
 
-/-- **Result 2.** Existence, uniqueness, and Empty Planet limits for
-semi-endogenous growth with `η > 0`. Jones (2022), pp. 3495–3496,
+/-- **Result 2.** Uniqueness and Empty Planet limits for any positive
+differentiable solution of the semi-endogenous ODE with `η > 0`. Existence of
+the closed form is proved in `knowledge_solves`. Jones (2022), pp. 3495–3496,
 equation (7), and Appendix A2. -/
 theorem result2 {A : ℝ → ℝ} {A₀ σ α N₀ lam β η : ℝ}
     (hA0 : 0 < A₀) (hσ : 0 < σ) (hα : 0 < α) (hN : 0 < N₀)

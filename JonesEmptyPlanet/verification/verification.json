@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T17:48:25.162324+00:00",
+  "checked_at_utc": "2026-12-30T21:18:26.769212+00:00",
   "theorems": 87,
   "module_theorems": {
     "JonesEmptyPlanet/Model.lean": 5,
@@ -1156,7 +1156,7 @@
     "JonesEmptyPlanet/Calculus.lean": "5229896f2e82adcf01dff18d9c96f2f9190b53b51b9d5e9bb72a1a1f3a4d432a",
     "JonesEmptyPlanet/Result1.lean": "56859dac535130dc3d4fc2775e108977b7bbc80df81aa3a3a1ae59d1c90efc6f",
     "JonesEmptyPlanet/Contrast.lean": "5b62855216d0e2d2389b75e21b3de4da2254e127d60ef0c061553e0c422c77e8",
-    "JonesEmptyPlanet/Result2.lean": "d8b5be55e1ee79dc48bdd72eeee5a5a98faf1cda85d1139574f86ed3bf2479e3",
+    "JonesEmptyPlanet/Result2.lean": "8fcd3795aa4b8c2e15150ee87cbc21da405a0d6e9e6bedd3104dbf8502f6c983",
     "JonesEmptyPlanet/Transition.lean": "b38e7ade3732332f3d5d0f723a1081e6184d90806df6fd3ef73b1982be73b34f",
     "JonesEmptyPlanet/Bridge.lean": "bc1b6df01487ef3df28bc8b505f04165997715bc0e170221308e305a8dbad021",
     "JonesEmptyPlanet.lean": "77809a43f9527787cbe41ed01bbee1c18af4bba9ecd6e76330ca26680489e81f",
@@ -1167,7 +1167,7 @@
     "scripts/verify.py": "3ccc3d368a76c42cc2e69e2d1f8fa4c1f759d91abe24ea5fba1a62f3164e0111",
     "UNLICENSE": "b5065838cbac452dfc855ba6e6e031481ad2c68406f70d21ead9321374653e6c"
   },
-  "fresh_audit_sha256": "231efeb8f910c8aea350ce4c5a14643971db25cebdebfa812659d28912e53cc5",
+  "fresh_audit_sha256": "31ea782a07bc33ecf3fc0bef5436ee0f38375521ba046cf10742e864066bb599",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Jones (2022) Empty Planet Results 1 and 2: endogenous and semi-endogenous growth with negative population growth, the constant-population contrast, the Result 2 transition growth rate, and the lambda=1, beta to 0+ bridge.",
   "source_provenance": "8c56fd2ab3fc9b32028c5a986755ec3d1e9a9ffc"

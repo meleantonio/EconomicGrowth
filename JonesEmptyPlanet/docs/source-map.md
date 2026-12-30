@@ -27,7 +27,7 @@ positive: `α, σ, λ, β, η, A₀, N₀ > 0`. Population is
 ## Encoding notes
 
 Differentiability is imposed at every date `t ≥ 0` by `DifferentiableAt ℝ A t`.
-The ODE is written with `deriv A t`. The closed forms are globally `C¹`.
+The ODE is written with `deriv A t`. The closed forms are `C¹` on `[0, ∞)`.
 
 The bridge is proved for the ideas path and the ideas limit. The corresponding
 income statements follow by raising to the power `σ`, but they are not stated
