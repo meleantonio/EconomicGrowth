@@ -1,0 +1,24 @@
+{
+  "library": "AcemogluRestrepo2018",
+  "modules": [
+    "AcemogluRestrepo2018/Model.lean",
+    "AcemogluRestrepo2018/Prices.lean",
+    "AcemogluRestrepo2018/Adoption.lean",
+    "AcemogluRestrepo2018/Productivity.lean",
+    "AcemogluRestrepo2018/LabourShare.lean",
+    "AcemogluRestrepo2018/Wages.lean",
+    "AcemogluRestrepo2018/Witness.lean"
+  ],
+  "theorem_counts": {
+    "AcemogluRestrepo2018/Model.lean": 25,
+    "AcemogluRestrepo2018/Prices.lean": 7,
+    "AcemogluRestrepo2018/Adoption.lean": 5,
+    "AcemogluRestrepo2018/Productivity.lean": 9,
+    "AcemogluRestrepo2018/LabourShare.lean": 11,
+    "AcemogluRestrepo2018/Wages.lean": 10,
+    "AcemogluRestrepo2018/Witness.lean": 22
+  },
+  "scope": "Symmetric-productivity CES baseline of the Acemoglu-Restrepo (2018) static task model: competitive factor prices as partial derivatives, cost-minimising adoption, the productivity effect, labour-share displacement versus reinstatement, wage-reducing automation, and an exact rational witness. Internal proposition and page locations were not verified against the AER full text. The general task comparative-advantage schedule gamma_L(i)/gamma_K(i) is not formalised.",
+  "source_commit": "8c56fd2ab3fc9b32028c5a986755ec3d1e9a9ffc",
+  "adaptation": "Independent original Lean formalization of the symmetric-productivity CES baseline. No upstream LeanEconomics proof text is imported."
+}

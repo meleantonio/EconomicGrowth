@@ -9,6 +9,7 @@ with its own `lean-toolchain`, `lake-manifest.json`, `proof-manifest.json` and
 | `SolowSwan/` | `Solow1956` | `v4.34.0` |
 | `Uzawa/` | `UzawaModern` | `v4.34.0-rc2` |
 | `RamseyCassKoopmans/` | `RamseyCassKoopmans` | `v4.34.0` |
+| `AcemogluRestrepo2018/` | `AcemogluRestrepo2018` | `v4.34.0` |
 
 The Acemoglu textbook projects live in `Acemoglu/<Project>` (library
 `Acemoglu<Project>`, toolchain `v4.34.0`); see `PROPOSAL-Acemoglu.md`. They depend

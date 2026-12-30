@@ -1,0 +1,1114 @@
+{
+  "checked_at_utc": "2026-12-30T21:16:00.991452+00:00",
+  "theorems": 89,
+  "module_theorems": {
+    "AcemogluRestrepo2018/Model.lean": 25,
+    "AcemogluRestrepo2018/Prices.lean": 7,
+    "AcemogluRestrepo2018/Adoption.lean": 5,
+    "AcemogluRestrepo2018/Productivity.lean": 9,
+    "AcemogluRestrepo2018/LabourShare.lean": 11,
+    "AcemogluRestrepo2018/Wages.lean": 10,
+    "AcemogluRestrepo2018/Witness.lean": 22
+  },
+  "audited_declarations": 107,
+  "declarations": [
+    {
+      "name": "AcemogluRestrepo2018.p",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yK",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yL",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.u",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Y",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.R",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.W",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labourShare",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.thetaStar",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.automatedShare",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.p_mul_sigma",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.p_ne_zero",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.one_div_p",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.one_sub_p",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.p_sub_one",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.one_div_sigma_sub_one",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.inv_sigma_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yK_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yL_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.thetaStar_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.thetaStar_lt_one",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.thetaStar_mem",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yK_gt_yL_iff",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yK_eq_yL_iff",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.u_term_K",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.u_term_L",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.u_eq_task_sum",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.u_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Y_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Y_rpow_p",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Y_rpow_inv_sigma",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.R_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.W_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labourShare_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.automatedShare_mem",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Model.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_u_K",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_u_L",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.mul_rpow_sub_one",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_Y_K",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_Y_L",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.rental_eq_deriv_Y",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_eq_deriv_Y",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Prices.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.rental_div_AK",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Adoption.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_div_AL",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Adoption.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.cost_ratio_lt_iff_unit_cost",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Adoption.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.unit_cost_lt_iff_yK_gt_yL",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Adoption.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.cost_minimising_adoption",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Adoption.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yK_rpow_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yL_rpow_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_u_theta",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_Y_theta",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_log_Y",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.productivity_effect_log_deriv",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.yK_rpow_gt_yL_iff",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.productivity_effect_pos_iff",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.productivity_effect_Y_pos_iff",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Productivity.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.taskOdds",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.effectiveRatio",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labourShare_eq_kernel",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labour_share_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.taskOdds_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.taskOdds_strictMonoOn",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labourShare_inner_strictMono",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labour_share_strictAntiOn",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.automation_lowers_labour_share",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.reinstatement_raises_labour_share",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_taskOdds",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_labourShare",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.labour_share_deriv_neg",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/LabourShare.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_W_theta",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.hasDerivAt_log_W",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_log_deriv_decomp",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_log_deriv_closed_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_log_deriv_closed",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.continuousAt_log_W_deriv_kernel",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_log_deriv_at_thetaStar",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.wage_deriv_neg_of_log",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.exists_wage_reducing_automation",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.gross_substitutes_wage_reducing_automation",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Wages.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.K",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.L",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.AK",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.AL",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.\u03c3",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.\u03b8",
+      "kind": "def",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.K_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.L_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.AK_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.AL_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.\u03c3_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.\u03c3_ne_one",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.\u03b8_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.\u03b8_lt_one",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.p_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.thetaStar_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.yK_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.yL_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.u_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.Y_eq",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_log_Y_deriv",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_log_Y_deriv_pos",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_labour_share",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_labour_share_deriv",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_labour_share_deriv_neg",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_log_W_deriv",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.witness_log_W_deriv_neg",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    },
+    {
+      "name": "AcemogluRestrepo2018.Witness.exact_rational_witness",
+      "kind": "theorem",
+      "module": "AcemogluRestrepo2018/Witness.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "AcemogluRestrepo2018.p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labourShare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.thetaStar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.automatedShare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.p_mul_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.p_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.one_div_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.one_sub_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.p_sub_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.one_div_sigma_sub_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.inv_sigma_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yK_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yL_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.thetaStar_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.thetaStar_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.thetaStar_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yK_gt_yL_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yK_eq_yL_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.u_term_K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.u_term_L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.u_eq_task_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.u_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Y_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Y_rpow_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Y_rpow_inv_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.R_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.W_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labourShare_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.automatedShare_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_u_K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_u_L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.mul_rpow_sub_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_Y_K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_Y_L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.rental_eq_deriv_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_eq_deriv_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.rental_div_AK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_div_AL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.cost_ratio_lt_iff_unit_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.unit_cost_lt_iff_yK_gt_yL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.cost_minimising_adoption": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yK_rpow_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yL_rpow_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_u_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_Y_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_log_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.productivity_effect_log_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.yK_rpow_gt_yL_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.productivity_effect_pos_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.productivity_effect_Y_pos_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.taskOdds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.effectiveRatio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labourShare_eq_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labour_share_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.taskOdds_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.taskOdds_strictMonoOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labourShare_inner_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labour_share_strictAntiOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.automation_lowers_labour_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.reinstatement_raises_labour_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_taskOdds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_labourShare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.labour_share_deriv_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_W_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.hasDerivAt_log_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_log_deriv_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_log_deriv_closed_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_log_deriv_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.continuousAt_log_W_deriv_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_log_deriv_at_thetaStar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.wage_deriv_neg_of_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.exists_wage_reducing_automation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.gross_substitutes_wage_reducing_automation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.AK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.AL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.\u03c3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.\u03b8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.K_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.L_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.AK_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.AL_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.\u03c3_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.\u03c3_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.\u03b8_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.\u03b8_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.p_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.thetaStar_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.yK_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.yL_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.u_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.Y_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_log_Y_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_log_Y_deriv_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_labour_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_labour_share_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_labour_share_deriv_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_log_W_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.witness_log_W_deriv_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AcemogluRestrepo2018.Witness.exact_rational_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "AcemogluRestrepo2018/Model.lean": "579727b1f698007b3f588ef7157ea26a688a6a9bb37e7f560e965293445a3c14",
+    "AcemogluRestrepo2018/Prices.lean": "fbe252cec0bae71c10b74e7760ef52be3341307d765913e73e332bf63aa5a065",
+    "AcemogluRestrepo2018/Adoption.lean": "5f1098f9a705bb4d32b3d9befc66f886d4e767b9e6446db06ebbf14380b48b78",
+    "AcemogluRestrepo2018/Productivity.lean": "35f599766003c86ac5f8d1dc15d4efa2437b8a247f9c90633b2892e45b74a988",
+    "AcemogluRestrepo2018/LabourShare.lean": "faeed04b7088586f67ef681bc127871a66b2bbf1b4498d8581ce0fd02115d4a9",
+    "AcemogluRestrepo2018/Wages.lean": "345eb5674841d74ef5f3bb0ecba021bd866747243e547b1c8b70df47c284486c",
+    "AcemogluRestrepo2018/Witness.lean": "933172d0f5ed9f6d46279bfd3f031e705f1a559caa4a702012c55827e157f428",
+    "AcemogluRestrepo2018.lean": "5d2a635d2e13e4c54d70f3166202edb0cfdec96fa57293f17cc91177ff661053",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "85aa8b8a820850c02e217b5d629a4ba9144c4e35509dbdc3220ada306ccce1ca",
+    "lake-manifest.json": "6df9c26a9b91c1f2d95944c0525b0ff6e1e3378792b73a4709cdad993b4f5df1",
+    "proof-manifest.json": "cc6a99c24955bfb1ee6be8059ae1c04f2e482be1691e423d282b7e218550af6d",
+    "scripts/verify.py": "3ccc3d368a76c42cc2e69e2d1f8fa4c1f759d91abe24ea5fba1a62f3164e0111",
+    "UNLICENSE": "b5065838cbac452dfc855ba6e6e031481ad2c68406f70d21ead9321374653e6c"
+  },
+  "fresh_audit_sha256": "0b118b139e8524b4a2b9846d44c177f189b798dfac284d80e56ed0c766c1fd2a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Symmetric-productivity CES baseline of the Acemoglu-Restrepo (2018) static task model: competitive factor prices as partial derivatives, cost-minimising adoption, the productivity effect, labour-share displacement versus reinstatement, wage-reducing automation, and an exact rational witness. Internal proposition and page locations were not verified against the AER full text. The general task comparative-advantage schedule gamma_L(i)/gamma_K(i) is not formalised.",
+  "source_provenance": "8c56fd2ab3fc9b32028c5a986755ec3d1e9a9ffc"
+}
