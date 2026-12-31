@@ -1,7 +1,7 @@
 # Acemoglu–Restrepo (2018) static task equilibrium in Lean
 
 This is the `AcemogluRestrepo2018/` proof project in
-[meleantonio/EconomicGrowth](https://github.com/meleantonio/EconomicGrowth).
+[LeanEconomics/EconomicGrowth](https://github.com/meleantonio/EconomicGrowth).
 Run the commands below from this directory: `cd AcemogluRestrepo2018` from the
 repository root. [Return to the growth library index](../README.md).
 

@@ -1,6 +1,6 @@
 # EconomicGrowth
 
-Lean 4 formalizations of growth theory. Three independent Lake projects, each
+Lean 4 formalizations of growth theory. Four independent Lake projects, each
 with its own `lean-toolchain`, `lake-manifest.json`, `proof-manifest.json` and
 `scripts/verify.py`:
 
