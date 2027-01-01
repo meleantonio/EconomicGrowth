@@ -1,15 +1,17 @@
 # Economic Growth in Lean
 
 Checked growth theory: Solow–Swan dynamics, two modern proofs of Uzawa
-representation results, and positive-discount Cass optimal growth with a
-Koopmans boundary investigation. Each folder is an independent Lean/Mathlib
-project with a precise statement, sources, examples, and reproducible proof checks.
+representation results, positive-discount Cass optimal growth with a
+Koopmans boundary investigation, and Jones (2022) Empty Planet Results 1 and 2.
+Each folder is an independent Lean/Mathlib project with a precise statement,
+sources, examples, and reproducible proof checks.
 
 | Project | Checked results | Start here |
 | --- | --- | --- |
 | [SolowSwan](SolowSwan/README.md) | 285 theorems: general neoclassical existence, uniqueness, stability, convergence, comparative statics, Golden Rule saving, Cobb–Douglas closed forms, and absolute convergence of identical economies with its exact rate, in both continuous and discrete time | [Acemoglu statement and proof](SolowSwan/docs/acemoglu-general-solow.md) |
 | [Uzawa](Uzawa/README.md) | 63 main theorems plus 3 obstruction lemmas: the published Jones–Scrimgeour/Schlicht route and a repaired elasticity route | [Comparison of the source versions](Uzawa/docs/uzawa-versions-comparison.md) |
 | [RamseyCassKoopmans](RamseyCassKoopmans/README.md) | 581 theorems: general Cass existence, uniqueness, monotone convergence, all-competitor asymptotic welfare comparison, explicit corner dynamics, a regular Koopmans Euler-path obstruction, the policy function and exact convergence rate, comparative statics and dynamics, the value function and envelope theorem, both welfare theorems, and a discrete-time library | [General Cass proof](RamseyCassKoopmans/docs/cass-general.md) and [Koopmans boundary analysis](RamseyCassKoopmans/docs/koopmans-boundary-obstruction.md) |
+| [JonesEmptyPlanet](JonesEmptyPlanet/README.md) | 87 theorems: Jones (2022) Results 1 and 2 with declining population, the constant-population contrast, the Result 2 transition growth rate, and the `λ = 1`, `β → 0⁺` bridge | [Source map](JonesEmptyPlanet/docs/source-map.md) |
 
 ## Scope
 

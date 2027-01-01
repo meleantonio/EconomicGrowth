@@ -1,0 +1,23 @@
+{
+  "library": "JonesEmptyPlanet",
+  "modules": [
+    "JonesEmptyPlanet/Model.lean",
+    "JonesEmptyPlanet/Calculus.lean",
+    "JonesEmptyPlanet/Result1.lean",
+    "JonesEmptyPlanet/Contrast.lean",
+    "JonesEmptyPlanet/Result2.lean",
+    "JonesEmptyPlanet/Transition.lean",
+    "JonesEmptyPlanet/Bridge.lean"
+  ],
+  "theorem_counts": {
+    "JonesEmptyPlanet/Model.lean": 5,
+    "JonesEmptyPlanet/Calculus.lean": 4,
+    "JonesEmptyPlanet/Result1.lean": 23,
+    "JonesEmptyPlanet/Contrast.lean": 11,
+    "JonesEmptyPlanet/Result2.lean": 25,
+    "JonesEmptyPlanet/Transition.lean": 11,
+    "JonesEmptyPlanet/Bridge.lean": 8
+  },
+  "scope": "Jones (2022) Empty Planet Results 1 and 2: endogenous and semi-endogenous growth with negative population growth, the constant-population contrast, the Result 2 transition growth rate, and the lambda=1, beta to 0+ bridge.",
+  "source_commit": "8c56fd2ab3fc9b32028c5a986755ec3d1e9a9ffc"
+}
